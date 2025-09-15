@@ -1,0 +1,5 @@
+{
+  "name": "Interactive Historical Timeline",
+  "description": "A dynamic and visually engaging timeline application to explore historical events. Users can navigate through key moments, view details with embedded media, and contribute by adding new events to the timeline.",
+  "requestFramePermissions": []
+}
